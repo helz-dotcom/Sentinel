@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="SentinelCore\SentinelCore.vcxproj" Id="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" />
+  <Project Path="Sentinel.vcxproj" Id="1be89d33-9d53-494d-9a1d-518e1988e8da" />
+</Solution>
